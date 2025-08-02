@@ -1,2 +1,2 @@
-# smi
-Sistema modular de informações
+# SMI
+SISTEMA MODULAR DE INFORMAÇÕES
